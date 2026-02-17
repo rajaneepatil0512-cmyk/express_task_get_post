@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Details Form</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+        background: linear-gradient(135deg,#e3f2fd,#ffffff);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        min-height:100vh;
+        padding:20px;
+    }
+
+    .container{
+        background:#fff;
+        padding:30px;
+        border-radius:12px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.1);
+        width:100%;
+        max-width:1000px;
+    }
+
+    .container h2{
+        text-align:center;
+        margin-bottom:25px;
+        color:#333;
+    }
+
+    .form-grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+    }
+
+    .form-group{
+        display:flex;
+        flex-direction:column;
+    }
+
+    label{
+        font-size:14px;
+        margin-bottom:6px;
+        color:#555;
+        font-weight:600;
+    }
+
+    input, select, textarea{
+        padding:10px;
+        border:1px solid #ccc;
+        border-radius:6px;
+        font-size:14px;
+        transition:0.3s;
+    }
+
+    input:focus, select:focus, textarea:focus{
+        border-color:#007bff;
+        outline:none;
+        box-shadow:0 0 5px rgba(0,123,255,0.2);
+    }
+
+    textarea{
+        resize:none;
+        height:40px;
+    }
+
+    .btn-group{
+        margin-top:25px;
+        text-align:center;
+    }
+
+    button{
+        padding:10px 25px;
+        border:none;
+        border-radius:6px;
+        font-size:14px;
+        cursor:pointer;
+        margin:5px;
+        transition:0.3s;
+    }
+
+    .submit-btn{
+        background:#007bff;
+        color:white;
+    }
+
+    .submit-btn:hover{
+        background:#0056b3;
+    }
+
+    .reset-btn{
+        background:#6c757d;
+        color:white;
+    }
+
+    .reset-btn:hover{
+        background:#545b62;
+    }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Product Details Form</h2>
+
+    <form action="/saveform" method="post">
+        <div class="form-grid">
+
+            <div class="form-group">
+                <label>Product Name</label>
+                <input type="text" id="userproduct" name="userproduct" placeholder="Enter product name">
+            </div>
+
+            <div class="form-group">
+                <label>Product ID</label>
+                <input type="text" id="productid" name="productid" placeholder="Enter product ID">
+            </div>
+
+            <div class="form-group">
+                <label>Category</label>
+                <input type="text" id="productcategory" name="productcategory" placeholder="Enter category">
+            </div>
+            <div class="form-group">
+                <label>Brand</label>
+                <input type="text"  id="productbrand" name="productbrand" placeholder="Enter brand name">
+            </div>
+
+            <div class="form-group">
+                <label>Price</label>
+                <input type="number" id="productprice" name="productprice" placeholder="Enter price">
+            </div>
+
+            <div class="form-group">
+                <label>Discount (%)</label>
+                <input type="number" id="productdiscount" name="productdiscount" placeholder="Enter discount">
+            </div>
+
+            <div class="form-group">
+                <label>Stock Quantity</label>
+                <input type="number" id="stockquantity" name="stockquantity" placeholder="Enter quantity">
+            </div>
+
+            <div class="form-group">
+                <label>Barcode</label>
+                <input type="text" id="barcode" name="barcode" placeholder="Enter barcode">
+            </div>
+
+            <div class="form-group">
+                <label>Weight</label>
+                <input type="text" id="productweight" name="productweight" placeholder="Enter weight">
+            </div>
+
+            <div class="form-group">
+                <label>Color</label>
+                <input type="text" id="productcolor" name="productcolor"  placeholder="Enter color">
+            </div>
+
+            <div class="form-group">
+                <label>Size</label>
+                <input type="text" id="productsize" name="productsize" placeholder="Enter size">
+            </div>
+
+            <div class="form-group">
+                <label>Material</label>
+                <input type="text" id="productmaterial" name="productmaterial" placeholder="Enter material">
+            </div>
+
+            <div class="form-group">
+                <label>Warranty</label>
+                <input type="text"  id="productwarranty" name="productwarranty"  placeholder="Enter warranty details">
+            </div>
+
+            <div class="form-group">
+                <label>Country of Origin</label>
+                <input type="text" id="productorigin" name="productorigin" placeholder="Enter country">
+            </div>
+
+            <div class="form-group">
+                <label>Description</label>
+                <textarea  id="productdescription" name="productdescription" placeholder="Enter product description"></textarea>
+            </div>
+
+        </div>
+
+        <div class="btn-group">
+            <button type="submit" class="submit-btn">Save Product</button>
+            <button type="reset" class="reset-btn">Reset</button>
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>

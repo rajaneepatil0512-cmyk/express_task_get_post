@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Information Card</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+        background:#f4f6f9;
+        padding:40px;
+        display:flex;
+        justify-content:center;
+    }
+
+    .product-card{
+        background:#ffffff;
+        width:100%;
+        max-width:1100px;
+        border-radius:12px;
+        box-shadow:0 8px 25px rgba(0,0,0,0.08);
+        padding:30px;
+    }
+
+    .product-header{
+        text-align:center;
+        margin-bottom:25px;
+        border-bottom:2px solid #f1f1f1;
+        padding-bottom:15px;
+    }
+
+    .product-header h2{
+        color:#333;
+        font-size:24px;
+    }
+
+    .product-grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+    }
+
+    .product-item{
+        background:#fafafa;
+        padding:15px;
+        border-radius:8px;
+        border:1px solid #eee;
+        transition:0.3s;
+    }
+
+    .product-item:hover{
+        box-shadow:0 4px 12px rgba(0,0,0,0.08);
+        transform:translateY(-3px);
+    }
+
+    .label{
+        font-size:13px;
+        color:#777;
+        margin-bottom:5px;
+    }
+
+    .value{
+        font-size:15px;
+        font-weight:600;
+        color:#333;
+    }
+
+    @media(max-width:600px){
+        body{
+            padding:15px;
+        }
+    }
+
+</style>
+</head>
+<body>
+
+<div class="product-card">
+
+    <div class="product-header">
+        <h2>Product Details</h2> <h4>
+        <a href="/">Add More</a></h4>
+    </div>
+
+    <div class="product-grid">
+
+        <div class="product-item">
+            <div class="label">Product Name</div>
+             <p><%- data.userproduct%></p>
+        </div>
+
+        <div class="product-item">
+            <div class="label">Product ID</div>
+             <p><%- data.productid%></p>
+        </div>
+
+        <div class="product-item">
+            <div class="label">Category</div>
+            <p><%- data.productcategory%></p>
+        </div>
+
+        <div class="product-item">
+            <div class="label">Brand</div>
+            <p><%- data.productbrand%></p>
+        </div>
+
+        <div class="product-item">
+            <div class="label">Price</div>
+             <p><%- data.productprice%></p>
+        </div>
+
+        <div class="product-item">
+            <div class="label">Discount</div>
+             <p><%- data.productdiscount%></p>
+        </div>
+
+        <div class="product-item">
+            <div class="label">Stock Quantity</div>
+            <p><%- data.stockquantity%></p>
+        </div>
+
+        <div class="product-item">
+            <div class="label">Barcode</div>
+            <p><%- data.barcode%></p>
+        </div>
+
+        <div class="product-item">
+            <div class="label">Weight</div>
+            <p><%- data.productweight%></p>
+        </div>
+
+        <div class="product-item">
+            <div class="label">Color</div>
+            <p><%- data.productcolor%></p>
+        </div>
+
+        <div class="product-item">
+            <div class="label">Size</div>
+             <p><%- data.productsize%></p>
+        </div>
+
+        <div class="product-item">
+            <div class="label">Material</div>
+            <p><%- data.productmaterial%></p>
+        </div>
+
+        <div class="product-item">
+            <div class="label">Warranty</div>
+               <p><%- data.productwarranty%></p>
+        </div>
+
+        <div class="product-item">
+            <div class="label">Country of Origin</div>
+             <p><%- data.productorigin%></p>
+        </div>
+
+        <div class="product-item">
+            <div class="label">Description</div>
+           <p><%- data.productdescription%></p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
